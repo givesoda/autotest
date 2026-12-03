@@ -1,0 +1,21 @@
+ LTR Android 稳定性自动化测试 —— 依赖
+ 安装：pip install -r requirements.txt
+
+ 版本为编写时验证通过的版本，更新后如出现兼容问题可回退到这些版本。
+
+Appium-Python-Client==6.7.0
+selenium==4.54.0
+pytest==9.2.0
+pytest-html==4.2.0
+PyYAML==6.0.4
+
+ 说明
+1. 还需要 Appium Server（Node.js 版本）与 uiautomator2 驱动：
+           npm install -g appium
+           appium driver install uiautomator2
+验证：appium driver list --installed
+
+ 2. 还需要 Android platform-tools（adb），并确保 adb devices 能看到设备。
+
+ 3. 本项目不依赖任何 Android 测试框架（UiAutomator/espresso），
+     全部操作通过 Appium + adb 完成。

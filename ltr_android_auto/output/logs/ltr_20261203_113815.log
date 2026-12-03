@@ -1,0 +1,23 @@
+11:38:15 | INFO    | 日志文件: G:\jio\ltr_android_auto\output\logs\ltr_20261203_113815.log
+11:38:16 | INFO    | ======================================================================
+11:38:16 | INFO    | LTR Android 稳定性自动化测试
+11:38:16 | INFO    | 设备 UDID   : 127.0.0.1:16384
+11:38:16 | INFO    | Appium      : http://127.0.0.1:4723
+11:38:16 | INFO    | 界面语言    : auto
+11:38:16 | INFO    | 循环缩放    : 1.00  单用例上限: 不限
+11:38:16 | INFO    | 时长缩放    : 1.00
+11:38:16 | INFO    | 跳过SIM用例 : True   跳过登录用例: True
+11:38:16 | INFO    | ======================================================================
+11:38:16 | INFO    | 设备信息: OPPO PJJ110 | Android 15 (SDK 35) | 语言 zh-Hans-CN
+11:38:16 | INFO    | 连接 Appium: http://127.0.0.1:4723  设备: 127.0.0.1:16384
+11:38:18 | INFO    | 会话已建立: 7e01b4f9-7927-4f7e-82e9-bcda95a78b4d
+11:38:18 | INFO    | 设备信息: 平台 15 | 尺寸 900x1600 | 型号 PJJ110
+11:38:18 | INFO    | Stability_11 图库  第 1 次循环
+11:38:18 | INFO    | 设备图片数量: 3
+11:38:18 | INFO    | 启动应用 [gallery] -> com.android.gallery3d/.app.GalleryActivity
+11:38:34 | INFO    | 启动应用 [gallery] -> com.android.gallery3d/.app.GalleryActivity
+11:38:51 | INFO    | Stability_11 图库  第 2 次循环
+11:38:51 | INFO    | 设备图片数量: 3
+11:38:51 | INFO    | 启动应用 [gallery] -> com.android.gallery3d/.app.GalleryActivity
+11:39:07 | INFO    | 启动应用 [gallery] -> com.android.gallery3d/.app.GalleryActivity
+11:39:24 | INFO    | 会话结束，共重建 0 次

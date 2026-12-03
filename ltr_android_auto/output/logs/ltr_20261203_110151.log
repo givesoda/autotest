@@ -1,0 +1,35 @@
+11:01:51 | INFO    | 日志文件: G:\jio\ltr_android_auto\output\logs\ltr_20261203_110151.log
+11:01:51 | INFO    | ======================================================================
+11:01:51 | INFO    | LTR Android 稳定性自动化测试
+11:01:51 | INFO    | 设备 UDID   : 127.0.0.1:16384
+11:01:51 | INFO    | Appium      : http://127.0.0.1:4723
+11:01:51 | INFO    | 界面语言    : auto
+11:01:51 | INFO    | 循环缩放    : 1.00  单用例上限: 不限
+11:01:51 | INFO    | 时长缩放    : 1.00
+11:01:51 | INFO    | 跳过SIM用例 : True   跳过登录用例: True
+11:01:51 | INFO    | ======================================================================
+11:01:52 | INFO    | 设备信息: OPPO PJJ110 | Android 15 (SDK 35) | 语言 zh-Hans-CN
+11:01:52 | INFO    | 连接 Appium: http://127.0.0.1:4723  设备: 127.0.0.1:16384
+11:01:54 | INFO    | 会话已建立: 892d42ad-cb94-4e63-8e65-d3c37d5a2326
+11:01:54 | INFO    | 设备信息: 平台 15 | 尺寸 900x1600 | 型号 PJJ110
+11:01:54 | INFO    | Stability_34 主题  第 1 次循环
+11:01:54 | INFO    | 启动应用 [theme] -> com.android.wallpaper/.picker.CustomizationPickerActivity
+11:02:10 | INFO    | 启动应用 [theme] -> com.android.wallpaper/<launcher>
+11:02:21 | INFO    | 启动应用 [theme] -> com.android.customization.themes/<launcher>
+11:02:32 | INFO    | 启动应用 [theme] -> com.android.settings/com.android.settings.Settings
+11:02:48 | WARNING | 应用启动失败（已按跳过处理）: 无法启动应用 [theme]。
+11:02:48 | INFO    | 主题 App 不可用，改用 设置 -> 显示 -> 壁纸和风格
+11:02:48 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+11:03:05 | INFO    | Stability_34 主题  第 2 次循环
+11:03:05 | INFO    | 启动应用 [theme] -> com.android.wallpaper/.picker.CustomizationPickerActivity
+11:03:21 | INFO    | 启动应用 [theme] -> com.android.wallpaper/<launcher>
+11:03:32 | INFO    | 启动应用 [theme] -> com.android.customization.themes/<launcher>
+11:03:43 | INFO    | 启动应用 [theme] -> com.android.settings/com.android.settings.Settings
+11:03:59 | WARNING | 应用启动失败（已按跳过处理）: 无法启动应用 [theme]。
+11:03:59 | INFO    | 主题 App 不可用，改用 设置 -> 显示 -> 壁纸和风格
+11:03:59 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+11:04:16 | INFO    | Stability_34 主题  第 3 次循环
+11:04:16 | INFO    | 启动应用 [theme] -> com.android.wallpaper/.picker.CustomizationPickerActivity
+11:04:32 | INFO    | 启动应用 [theme] -> com.android.wallpaper/<launcher>
+11:04:43 | INFO    | 启动应用 [theme] -> com.android.customization.themes/<launcher>
+11:04:46 | INFO    | 会话结束，共重建 0 次

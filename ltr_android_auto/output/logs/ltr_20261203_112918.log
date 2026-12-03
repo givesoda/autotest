@@ -1,0 +1,29 @@
+11:29:18 | INFO    | 日志文件: G:\jio\ltr_android_auto\output\logs\ltr_20261203_112918.log
+11:29:19 | INFO    | ======================================================================
+11:29:19 | INFO    | LTR Android 稳定性自动化测试
+11:29:19 | INFO    | 设备 UDID   : 127.0.0.1:16384
+11:29:19 | INFO    | Appium      : http://127.0.0.1:4723
+11:29:19 | INFO    | 界面语言    : auto
+11:29:19 | INFO    | 循环缩放    : 1.00  单用例上限: 不限
+11:29:19 | INFO    | 时长缩放    : 1.00
+11:29:19 | INFO    | 跳过SIM用例 : True   跳过登录用例: True
+11:29:19 | INFO    | ======================================================================
+11:29:19 | INFO    | 设备信息: OPPO PJJ110 | Android 15 (SDK 35) | 语言 zh-Hans-CN
+11:29:20 | INFO    | 连接 Appium: http://127.0.0.1:4723  设备: 127.0.0.1:16384
+11:29:22 | INFO    | 会话已建立: 8f37dac3-0929-46ca-9724-c1386ab969ca
+11:29:22 | INFO    | 设备信息: 平台 15 | 尺寸 900x1600 | 型号 PJJ110
+11:29:22 | INFO    | Stability_11 图库  第 1 次循环
+11:29:22 | INFO    | 设备图片数量: 3
+11:29:22 | INFO    | 启动应用 [gallery] -> com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity
+11:29:26 | WARNING | am start 失败(com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity): Starting: Intent { cmp=com.google.android.apps.photos/.home.HomeActivity }
+Error type 3
+Error: Activity class {com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity} does not
+11:29:38 | INFO    | 启动应用 [gallery] -> com.android.gallery3d/<launcher>
+11:29:49 | INFO    | Stability_11 图库  第 2 次循环
+11:29:49 | INFO    | 设备图片数量: 3
+11:29:49 | INFO    | 启动应用 [gallery] -> com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity
+11:29:54 | WARNING | am start 失败(com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity): Starting: Intent { cmp=com.google.android.apps.photos/.home.HomeActivity }
+Error type 3
+Error: Activity class {com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity} does not
+11:30:05 | INFO    | 启动应用 [gallery] -> com.android.gallery3d/<launcher>
+11:30:16 | INFO    | 会话结束，共重建 0 次

@@ -1,0 +1,47 @@
+10:39:27 | INFO    | 日志文件: G:\jio\ltr_android_auto\output\logs\ltr_20261203_103927.log
+10:39:28 | INFO    | ======================================================================
+10:39:28 | INFO    | LTR Android 稳定性自动化测试
+10:39:28 | INFO    | 设备 UDID   : 127.0.0.1:16384
+10:39:28 | INFO    | Appium      : http://127.0.0.1:4723
+10:39:28 | INFO    | 界面语言    : auto
+10:39:28 | INFO    | 循环缩放    : 1.00  单用例上限: 不限
+10:39:28 | INFO    | 时长缩放    : 1.00
+10:39:28 | INFO    | 跳过SIM用例 : True   跳过登录用例: True
+10:39:28 | INFO    | ======================================================================
+10:39:28 | INFO    | 设备信息: OPPO PJJ110 | Android 15 (SDK 35) | 语言 zh-Hans-CN
+10:39:29 | INFO    | 连接 Appium: http://127.0.0.1:4723  设备: 127.0.0.1:16384
+10:39:38 | INFO    | 会话已建立: d1c26efd-8df2-4281-b441-01923ba5441e
+10:39:38 | INFO    | 设备信息: 平台 15 | 尺寸 900x1600 | 型号 PJJ110
+10:39:38 | INFO    | Stability_34 主题  第 1 次循环
+10:39:38 | INFO    | 启动应用 [theme] -> com.android.wallpaper/.picker.CategoryPickerActivity
+10:39:56 | INFO    | 启动应用 [theme] -> com.android.wallpaper/<launcher>
+10:40:07 | INFO    | 启动应用 [theme] -> com.android.customization.themes/<launcher>
+10:40:18 | INFO    | 启动应用 [theme] -> com.android.settings/com.android.settings.Settings
+10:40:35 | WARNING | 应用启动失败（已按跳过处理）: 无法启动应用 [theme]。
+10:40:35 | INFO    | 主题 App 不可用，改用 设置 -> 显示 -> 壁纸和风格
+10:40:35 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+10:40:51 | INFO    | Stability_34 主题  第 2 次循环
+10:40:51 | INFO    | 启动应用 [theme] -> com.android.wallpaper/.picker.CategoryPickerActivity
+10:41:08 | INFO    | 启动应用 [theme] -> com.android.wallpaper/<launcher>
+10:41:19 | INFO    | 启动应用 [theme] -> com.android.customization.themes/<launcher>
+10:41:31 | INFO    | 启动应用 [theme] -> com.android.settings/com.android.settings.Settings
+10:41:47 | WARNING | 应用启动失败（已按跳过处理）: 无法启动应用 [theme]。
+10:41:47 | INFO    | 主题 App 不可用，改用 设置 -> 显示 -> 壁纸和风格
+10:41:47 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+10:42:04 | INFO    | Stability_34 主题  第 3 次循环
+10:42:04 | INFO    | 启动应用 [theme] -> com.android.wallpaper/.picker.CategoryPickerActivity
+10:42:20 | INFO    | 启动应用 [theme] -> com.android.wallpaper/<launcher>
+10:42:32 | INFO    | 启动应用 [theme] -> com.android.customization.themes/<launcher>
+10:42:43 | INFO    | 启动应用 [theme] -> com.android.settings/com.android.settings.Settings
+10:42:59 | WARNING | 应用启动失败（已按跳过处理）: 无法启动应用 [theme]。
+10:42:59 | INFO    | 主题 App 不可用，改用 设置 -> 显示 -> 壁纸和风格
+10:42:59 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+10:43:15 | INFO    | Stability_34 主题  第 4 次循环
+10:43:15 | INFO    | 启动应用 [theme] -> com.android.wallpaper/.picker.CategoryPickerActivity
+10:43:32 | INFO    | 启动应用 [theme] -> com.android.wallpaper/<launcher>
+10:43:43 | INFO    | 启动应用 [theme] -> com.android.customization.themes/<launcher>
+10:43:54 | INFO    | 启动应用 [theme] -> com.android.settings/com.android.settings.Settings
+10:44:11 | WARNING | 应用启动失败（已按跳过处理）: 无法启动应用 [theme]。
+10:44:11 | INFO    | 主题 App 不可用，改用 设置 -> 显示 -> 壁纸和风格
+10:44:11 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+10:44:23 | INFO    | 会话结束，共重建 0 次

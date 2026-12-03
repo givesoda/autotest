@@ -1,0 +1,281 @@
+10:06:45 | INFO    | 日志文件: G:\jio\ltr_android_auto\output\logs\ltr_20261203_100645.log
+10:06:46 | INFO    | ======================================================================
+10:06:46 | INFO    | LTR Android 稳定性自动化测试
+10:06:46 | INFO    | 设备 UDID   : 127.0.0.1:16384
+10:06:46 | INFO    | Appium      : http://127.0.0.1:4723
+10:06:46 | INFO    | 界面语言    : auto
+10:06:46 | INFO    | 循环缩放    : 1.00  单用例上限: 不限
+10:06:46 | INFO    | 时长缩放    : 1.00
+10:06:46 | INFO    | 跳过SIM用例 : True   跳过登录用例: True
+10:06:46 | INFO    | ======================================================================
+10:06:46 | INFO    | 设备信息: OPPO PJJ110 | Android 15 (SDK 35) | 语言 zh-Hans-CN
+10:06:46 | INFO    | 连接 Appium: http://127.0.0.1:4723  设备: 127.0.0.1:16384
+10:06:51 | INFO    | 会话已建立: ec796346-bdd9-4dd0-b2eb-2acf041bb241
+10:06:51 | INFO    | 设备信息: 平台 15 | 尺寸 900x1600 | 型号 PJJ110
+10:06:51 | INFO    | ============================================================
+10:06:51 | INFO    | Stability_01 联系人  第 1 次循环
+10:06:51 | INFO    | 启动应用 [contacts] -> com.google.android.contacts/com.android.contacts.activities.PeopleActivity
+10:06:56 | WARNING | am start 失败(com.google.android.contacts/com.android.contacts.activities.PeopleActivity): Starting: Intent { cmp=com.google.android.contacts/com.android.contacts.activities.PeopleActivity }
+Error type 3
+Error: Activity class {com.google.android.contacts/com.android.contacts.activities.Peop
+10:07:08 | INFO    | ============================================================
+10:07:08 | INFO    | Stability_01 联系人  第 2 次循环
+10:07:08 | INFO    | 启动应用 [contacts] -> com.google.android.contacts/com.android.contacts.activities.PeopleActivity
+10:07:12 | WARNING | am start 失败(com.google.android.contacts/com.android.contacts.activities.PeopleActivity): Starting: Intent { cmp=com.google.android.contacts/com.android.contacts.activities.PeopleActivity }
+Error type 3
+Error: Activity class {com.google.android.contacts/com.android.contacts.activities.Peop
+10:07:24 | INFO    | Stability_08 相机拍照  第 1 次循环
+10:07:24 | INFO    | 启动应用 [camera] -> com.android.camera2/com.android.camera.CameraLauncher
+10:07:41 | INFO    | Stability_08 相机拍照  第 2 次循环
+10:07:41 | INFO    | 启动应用 [camera] -> com.android.camera2/com.android.camera.CameraLauncher
+10:07:57 | INFO    | Stability_10 相机摄像  第 1 次循环
+10:07:57 | INFO    | 启动应用 [camera] -> com.android.camera2/com.android.camera.CameraLauncher
+10:08:14 | INFO    | Stability_10 相机摄像  第 2 次循环
+10:08:14 | INFO    | 启动应用 [camera] -> com.android.camera2/com.android.camera.CameraLauncher
+10:08:30 | INFO    | Stability_11 图库  第 1 次循环
+10:08:31 | INFO    | Stability_11 图库  第 2 次循环
+10:08:31 | INFO    | Stability_11 图库  第 3 次循环
+10:08:31 | INFO    | Stability_11 图库  第 4 次循环
+10:08:31 | INFO    | Stability_11 图库  第 5 次循环
+10:08:32 | INFO    | Stability_12 图库照片删除  第 1 次循环
+10:08:32 | INFO    | Stability_12 图库照片删除  第 2 次循环
+10:08:32 | INFO    | Stability_12 图库照片删除  第 3 次循环
+10:08:33 | INFO    | Stability_13 本地视频  第 1 次循环
+10:08:33 | INFO    | Stability_14 在线视频  第 1 次循环
+10:08:34 | INFO    | 启动应用 [youtube] -> com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity
+10:08:38 | WARNING | am start 失败(com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity): Starting: Intent { cmp=com.google.android.youtube/.app.honeycomb.Shell }
+Error type 3
+Error: Activity class {com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell} does not exist.
+10:08:50 | INFO    | Stability_15 音乐播放  第 1 次循环
+10:08:50 | INFO    | Stability_17 音乐后台播放  第 1 次循环
+10:08:50 | INFO    | Stability_17 音乐后台播放  第 2 次循环
+10:08:51 | INFO    | Stability_18 浏览器浏览网页  第 1 次循环
+10:08:51 | INFO    | 启动应用 [browser] -> com.android.chrome/com.google.android.apps.chrome.Main
+10:08:55 | WARNING | am start 失败(com.android.chrome/com.google.android.apps.chrome.Main): Starting: Intent { cmp=com.android.chrome/com.google.android.apps.chrome.Main }
+Error type 3
+Error: Activity class {com.android.chrome/com.google.android.apps.chrome.Main} does not exist.
+10:09:07 | INFO    | 启动应用 [browser] -> com.android.chrome/com.google.android.apps.chrome.IntentDispatcher
+10:09:11 | WARNING | am start 失败(com.android.chrome/com.google.android.apps.chrome.IntentDispatcher): Starting: Intent { cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher }
+Error type 3
+Error: Activity class {com.android.chrome/com.google.android.apps.chrome.IntentDispatcher} does
+10:09:23 | INFO    | Stability_18 浏览器浏览网页  第 2 次循环
+10:09:23 | INFO    | 启动应用 [browser] -> com.android.chrome/com.google.android.apps.chrome.Main
+10:09:28 | WARNING | am start 失败(com.android.chrome/com.google.android.apps.chrome.Main): Starting: Intent { cmp=com.android.chrome/com.google.android.apps.chrome.Main }
+Error type 3
+Error: Activity class {com.android.chrome/com.google.android.apps.chrome.Main} does not exist.
+10:09:40 | INFO    | 启动应用 [browser] -> com.android.chrome/com.google.android.apps.chrome.IntentDispatcher
+10:09:44 | WARNING | am start 失败(com.android.chrome/com.google.android.apps.chrome.IntentDispatcher): Starting: Intent { cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher }
+Error type 3
+Error: Activity class {com.android.chrome/com.google.android.apps.chrome.IntentDispatcher} does
+10:09:56 | INFO    | Stability_19 浏览器在线视频  第 1 次循环
+10:09:56 | INFO    | 启动应用 [browser] -> com.android.chrome/com.google.android.apps.chrome.Main
+10:10:01 | WARNING | am start 失败(com.android.chrome/com.google.android.apps.chrome.Main): Starting: Intent { cmp=com.android.chrome/com.google.android.apps.chrome.Main }
+Error type 3
+Error: Activity class {com.android.chrome/com.google.android.apps.chrome.Main} does not exist.
+10:10:12 | INFO    | 启动应用 [browser] -> com.android.chrome/com.google.android.apps.chrome.IntentDispatcher
+10:10:17 | WARNING | am start 失败(com.android.chrome/com.google.android.apps.chrome.IntentDispatcher): Starting: Intent { cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher }
+Error type 3
+Error: Activity class {com.android.chrome/com.google.android.apps.chrome.IntentDispatcher} does
+10:10:29 | INFO    | Stability_26 地图  第 1 次循环
+10:10:29 | INFO    | 启动应用 [maps] -> com.google.android.apps.maps/com.google.android.maps.MapsActivity
+10:10:33 | WARNING | am start 失败(com.google.android.apps.maps/com.google.android.maps.MapsActivity): Starting: Intent { cmp=com.google.android.apps.maps/com.google.android.maps.MapsActivity }
+Error type 3
+Error: Activity class {com.google.android.apps.maps/com.google.android.maps.MapsActivity} does n
+10:10:45 | INFO    | Stability_26 地图  第 2 次循环
+10:10:45 | INFO    | 启动应用 [maps] -> com.google.android.apps.maps/com.google.android.maps.MapsActivity
+10:10:50 | WARNING | am start 失败(com.google.android.apps.maps/com.google.android.maps.MapsActivity): Starting: Intent { cmp=com.google.android.apps.maps/com.google.android.maps.MapsActivity }
+Error type 3
+Error: Activity class {com.google.android.apps.maps/com.google.android.maps.MapsActivity} does n
+10:11:02 | INFO    | Stability_27 wifi 连接  第 1 次循环
+10:11:02 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+10:11:18 | INFO    | Stability_28 蓝牙 wifi 开关  第 1 次循环
+10:11:18 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+10:11:34 | INFO    | Stability_28 蓝牙 wifi 开关  第 2 次循环
+10:11:34 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+10:11:51 | INFO    | Stability_30 文件管家  第 1 次循环
+10:11:51 | INFO    | 已准备测试文件: /sdcard/Download/ltr_test_file.txt
+10:11:51 | INFO    | 启动应用 [files] -> com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity
+10:11:55 | WARNING | am start 失败(com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity): Starting: Intent { cmp=com.google.android.apps.nbu.files/.home.HomeActivity }
+Error type 3
+Error: Activity class {com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity}
+10:12:07 | INFO    | 启动应用 [files] -> com.android.documentsui/<launcher>
+10:12:18 | INFO    | 启动应用 [files] -> com.google.android.documentsui/<launcher>
+10:12:29 | INFO    | Stability_31 日历  第 1 次循环
+10:12:29 | INFO    | 启动应用 [calendar] -> com.google.android.calendar/com.android.calendar.AllInOneActivity
+10:12:34 | WARNING | am start 失败(com.google.android.calendar/com.android.calendar.AllInOneActivity): Starting: Intent { cmp=com.google.android.calendar/com.android.calendar.AllInOneActivity }
+Error type 3
+Error: Activity class {com.google.android.calendar/com.android.calendar.AllInOneActivity} does n
+10:12:45 | INFO    | Stability_31 日历  第 2 次循环
+10:12:45 | INFO    | 启动应用 [calendar] -> com.google.android.calendar/com.android.calendar.AllInOneActivity
+10:12:49 | WARNING | am start 失败(com.google.android.calendar/com.android.calendar.AllInOneActivity): Starting: Intent { cmp=com.google.android.calendar/com.android.calendar.AllInOneActivity }
+Error type 3
+Error: Activity class {com.google.android.calendar/com.android.calendar.AllInOneActivity} does n
+10:13:01 | INFO    | Stability_31 日历  第 3 次循环
+10:13:01 | INFO    | 启动应用 [calendar] -> com.google.android.calendar/com.android.calendar.AllInOneActivity
+10:13:05 | WARNING | am start 失败(com.google.android.calendar/com.android.calendar.AllInOneActivity): Starting: Intent { cmp=com.google.android.calendar/com.android.calendar.AllInOneActivity }
+Error type 3
+Error: Activity class {com.google.android.calendar/com.android.calendar.AllInOneActivity} does n
+10:13:17 | INFO    | Stability_31 日历  第 4 次循环
+10:13:17 | INFO    | 启动应用 [calendar] -> com.google.android.calendar/com.android.calendar.AllInOneActivity
+10:13:22 | WARNING | am start 失败(com.google.android.calendar/com.android.calendar.AllInOneActivity): Starting: Intent { cmp=com.google.android.calendar/com.android.calendar.AllInOneActivity }
+Error type 3
+Error: Activity class {com.google.android.calendar/com.android.calendar.AllInOneActivity} does n
+10:13:34 | INFO    | Stability_31 日历  第 5 次循环
+10:13:34 | INFO    | 启动应用 [calendar] -> com.google.android.calendar/com.android.calendar.AllInOneActivity
+10:13:38 | WARNING | am start 失败(com.google.android.calendar/com.android.calendar.AllInOneActivity): Starting: Intent { cmp=com.google.android.calendar/com.android.calendar.AllInOneActivity }
+Error type 3
+Error: Activity class {com.google.android.calendar/com.android.calendar.AllInOneActivity} does n
+10:13:50 | INFO    | Stability_32 时钟  第 1 次循环
+10:13:50 | INFO    | 启动应用 [clock] -> com.google.android.deskclock/com.android.deskclock.DeskClock
+10:13:54 | WARNING | am start 失败(com.google.android.deskclock/com.android.deskclock.DeskClock): Starting: Intent { cmp=com.google.android.deskclock/com.android.deskclock.DeskClock }
+Error type 3
+Error: Activity class {com.google.android.deskclock/com.android.deskclock.DeskClock} does not exist.
+10:14:06 | INFO    | Stability_32 时钟  第 2 次循环
+10:14:06 | INFO    | 启动应用 [clock] -> com.google.android.deskclock/com.android.deskclock.DeskClock
+10:14:11 | WARNING | am start 失败(com.google.android.deskclock/com.android.deskclock.DeskClock): Starting: Intent { cmp=com.google.android.deskclock/com.android.deskclock.DeskClock }
+Error type 3
+Error: Activity class {com.google.android.deskclock/com.android.deskclock.DeskClock} does not exist.
+10:14:23 | INFO    | Stability_32 时钟  第 3 次循环
+10:14:23 | INFO    | 启动应用 [clock] -> com.google.android.deskclock/com.android.deskclock.DeskClock
+10:14:27 | WARNING | am start 失败(com.google.android.deskclock/com.android.deskclock.DeskClock): Starting: Intent { cmp=com.google.android.deskclock/com.android.deskclock.DeskClock }
+Error type 3
+Error: Activity class {com.google.android.deskclock/com.android.deskclock.DeskClock} does not exist.
+10:14:39 | INFO    | Stability_32 时钟  第 4 次循环
+10:14:39 | INFO    | 启动应用 [clock] -> com.google.android.deskclock/com.android.deskclock.DeskClock
+10:14:43 | WARNING | am start 失败(com.google.android.deskclock/com.android.deskclock.DeskClock): Starting: Intent { cmp=com.google.android.deskclock/com.android.deskclock.DeskClock }
+Error type 3
+Error: Activity class {com.google.android.deskclock/com.android.deskclock.DeskClock} does not exist.
+10:14:55 | INFO    | Stability_32 时钟  第 5 次循环
+10:14:55 | INFO    | 启动应用 [clock] -> com.google.android.deskclock/com.android.deskclock.DeskClock
+10:15:00 | WARNING | am start 失败(com.google.android.deskclock/com.android.deskclock.DeskClock): Starting: Intent { cmp=com.google.android.deskclock/com.android.deskclock.DeskClock }
+Error type 3
+Error: Activity class {com.google.android.deskclock/com.android.deskclock.DeskClock} does not exist.
+10:15:11 | INFO    | Stability_33 录音机  第 1 次循环
+10:15:11 | INFO    | 启动应用 [recorder] -> com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity
+10:15:16 | WARNING | am start 失败(com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity): Starting: Intent { cmp=com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity }
+Error type 3
+Error: Activity class {com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity} does n
+10:15:28 | INFO    | Stability_33 录音机  第 2 次循环
+10:15:28 | INFO    | 启动应用 [recorder] -> com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity
+10:15:32 | WARNING | am start 失败(com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity): Starting: Intent { cmp=com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity }
+Error type 3
+Error: Activity class {com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity} does n
+10:15:44 | INFO    | Stability_33 录音机  第 3 次循环
+10:15:44 | INFO    | 启动应用 [recorder] -> com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity
+10:15:48 | WARNING | am start 失败(com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity): Starting: Intent { cmp=com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity }
+Error type 3
+Error: Activity class {com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity} does n
+10:16:00 | INFO    | Stability_33 录音机  第 4 次循环
+10:16:00 | INFO    | 启动应用 [recorder] -> com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity
+10:16:05 | WARNING | am start 失败(com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity): Starting: Intent { cmp=com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity }
+Error type 3
+Error: Activity class {com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity} does n
+10:16:17 | INFO    | Stability_33 录音机  第 5 次循环
+10:16:17 | INFO    | 启动应用 [recorder] -> com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity
+10:16:21 | WARNING | am start 失败(com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity): Starting: Intent { cmp=com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity }
+Error type 3
+Error: Activity class {com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity} does n
+10:16:33 | INFO    | Stability_34 主题  第 1 次循环
+10:16:33 | INFO    | 启动应用 [theme] -> com.android.wallpaper/.picker.CategoryPickerActivity
+10:16:50 | INFO    | 启动应用 [theme] -> com.android.wallpaper/<launcher>
+10:17:01 | INFO    | 启动应用 [theme] -> com.android.customization.themes/<launcher>
+10:17:12 | INFO    | 启动应用 [theme] -> com.android.settings/com.android.settings.Settings
+10:17:28 | WARNING | 应用启动失败（已按跳过处理）: 无法启动应用 [theme]。
+10:17:28 | INFO    | 主题 App 不可用，改用 设置 -> 显示 -> 壁纸和风格
+10:17:28 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+10:17:45 | INFO    | Stability_34 主题  第 2 次循环
+10:17:45 | INFO    | 启动应用 [theme] -> com.android.wallpaper/.picker.CategoryPickerActivity
+10:18:01 | INFO    | 启动应用 [theme] -> com.android.wallpaper/<launcher>
+10:18:12 | INFO    | 启动应用 [theme] -> com.android.customization.themes/<launcher>
+10:18:23 | INFO    | 启动应用 [theme] -> com.android.settings/com.android.settings.Settings
+10:18:40 | WARNING | 应用启动失败（已按跳过处理）: 无法启动应用 [theme]。
+10:18:40 | INFO    | 主题 App 不可用，改用 设置 -> 显示 -> 壁纸和风格
+10:18:40 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+10:18:56 | INFO    | Stability_34 主题  第 3 次循环
+10:18:56 | INFO    | 启动应用 [theme] -> com.android.wallpaper/.picker.CategoryPickerActivity
+10:19:13 | INFO    | 启动应用 [theme] -> com.android.wallpaper/<launcher>
+10:19:24 | INFO    | 启动应用 [theme] -> com.android.customization.themes/<launcher>
+10:19:35 | INFO    | 启动应用 [theme] -> com.android.settings/com.android.settings.Settings
+10:19:51 | WARNING | 应用启动失败（已按跳过处理）: 无法启动应用 [theme]。
+10:19:51 | INFO    | 主题 App 不可用，改用 设置 -> 显示 -> 壁纸和风格
+10:19:51 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+10:20:08 | INFO    | Stability_34 主题  第 4 次循环
+10:20:08 | INFO    | 启动应用 [theme] -> com.android.wallpaper/.picker.CategoryPickerActivity
+10:20:24 | INFO    | 启动应用 [theme] -> com.android.wallpaper/<launcher>
+10:20:35 | INFO    | 启动应用 [theme] -> com.android.customization.themes/<launcher>
+10:20:46 | INFO    | 启动应用 [theme] -> com.android.settings/com.android.settings.Settings
+10:21:03 | WARNING | 应用启动失败（已按跳过处理）: 无法启动应用 [theme]。
+10:21:03 | INFO    | 主题 App 不可用，改用 设置 -> 显示 -> 壁纸和风格
+10:21:03 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+10:21:20 | INFO    | Stability_34 主题  第 5 次循环
+10:21:20 | INFO    | 启动应用 [theme] -> com.android.wallpaper/.picker.CategoryPickerActivity
+10:21:36 | INFO    | 启动应用 [theme] -> com.android.wallpaper/<launcher>
+10:21:47 | INFO    | 启动应用 [theme] -> com.android.customization.themes/<launcher>
+10:21:58 | INFO    | 启动应用 [theme] -> com.android.settings/com.android.settings.Settings
+10:22:14 | WARNING | 应用启动失败（已按跳过处理）: 无法启动应用 [theme]。
+10:22:14 | INFO    | 主题 App 不可用，改用 设置 -> 显示 -> 壁纸和风格
+10:22:14 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+10:22:31 | INFO    | Stability_35 应用启动  第 1 次循环
+10:22:35 | INFO    | 启动应用 [camera] -> com.android.camera2/com.android.camera.CameraLauncher
+10:22:52 | WARNING | 启动应用失败 camera: 无法启动应用 [camera]。
+10:22:55 | INFO    | 启动应用 [dialer] -> com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity
+10:22:59 | WARNING | am start 失败(com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity): Starting: Intent { cmp=com.google.android.dialer/.extensions.GoogleDialtactsActivity }
+Error type 3
+Error: Activity class {com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtact
+10:23:11 | WARNING | 启动应用失败 dialer: 无法启动应用 [dialer]。
+10:23:14 | INFO    | 启动应用 [messaging] -> com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity
+10:23:19 | WARNING | am start 失败(com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity): Starting: Intent { cmp=com.google.android.apps.messaging/.ui.ConversationListActivity }
+Error type 3
+Error: Activity class {com.google.android.apps.messaging/com.google.android.apps.messaging.ui.Conve
+10:23:31 | WARNING | 启动应用失败 messaging: 无法启动应用 [messaging]。
+10:23:34 | INFO    | 启动应用 [contacts] -> com.google.android.contacts/com.android.contacts.activities.PeopleActivity
+10:23:39 | WARNING | am start 失败(com.google.android.contacts/com.android.contacts.activities.PeopleActivity): Starting: Intent { cmp=com.google.android.contacts/com.android.contacts.activities.PeopleActivity }
+Error type 3
+Error: Activity class {com.google.android.contacts/com.android.contacts.activities.Peop
+10:23:51 | WARNING | 启动应用失败 contacts: 无法启动应用 [contacts]。
+10:23:54 | INFO    | 启动应用 [browser] -> com.android.chrome/com.google.android.apps.chrome.Main
+10:23:59 | WARNING | am start 失败(com.android.chrome/com.google.android.apps.chrome.Main): Starting: Intent { cmp=com.android.chrome/com.google.android.apps.chrome.Main }
+Error type 3
+Error: Activity class {com.android.chrome/com.google.android.apps.chrome.Main} does not exist.
+10:24:11 | INFO    | 启动应用 [browser] -> com.android.chrome/com.google.android.apps.chrome.IntentDispatcher
+10:24:15 | WARNING | am start 失败(com.android.chrome/com.google.android.apps.chrome.IntentDispatcher): Starting: Intent { cmp=com.android.chrome/com.google.android.apps.chrome.IntentDispatcher }
+Error type 3
+Error: Activity class {com.android.chrome/com.google.android.apps.chrome.IntentDispatcher} does
+10:24:27 | WARNING | 启动应用失败 browser: 无法启动应用 [browser]。
+10:24:30 | INFO    | 启动应用 [music] -> com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity
+10:24:35 | WARNING | am start 失败(com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity): Starting: Intent { cmp=com.google.android.apps.youtube.music/.activities.MusicActivity }
+Error type 3
+Error: Activity class {com.google.android.apps.youtube.music/com.google.android.apps.youtube.music
+10:24:47 | INFO    | 启动应用 [music] -> com.google.android.apps.youtube.music/<launcher>
+10:24:58 | INFO    | 启动应用 [music] -> com.sec.android.app.music/<launcher>
+10:25:09 | WARNING | 启动应用失败 music: 无法启动应用 [music]。
+10:25:12 | INFO    | 启动应用 [calendar] -> com.google.android.calendar/com.android.calendar.AllInOneActivity
+10:25:16 | WARNING | am start 失败(com.google.android.calendar/com.android.calendar.AllInOneActivity): Starting: Intent { cmp=com.google.android.calendar/com.android.calendar.AllInOneActivity }
+Error type 3
+Error: Activity class {com.google.android.calendar/com.android.calendar.AllInOneActivity} does n
+10:25:28 | WARNING | 启动应用失败 calendar: 无法启动应用 [calendar]。
+10:25:31 | INFO    | 启动应用 [clock] -> com.google.android.deskclock/com.android.deskclock.DeskClock
+10:25:35 | WARNING | am start 失败(com.google.android.deskclock/com.android.deskclock.DeskClock): Starting: Intent { cmp=com.google.android.deskclock/com.android.deskclock.DeskClock }
+Error type 3
+Error: Activity class {com.google.android.deskclock/com.android.deskclock.DeskClock} does not exist.
+10:25:47 | WARNING | 启动应用失败 clock: 无法启动应用 [clock]。
+10:25:50 | INFO    | 启动应用 [files] -> com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity
+10:25:55 | WARNING | am start 失败(com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity): Starting: Intent { cmp=com.google.android.apps.nbu.files/.home.HomeActivity }
+Error type 3
+Error: Activity class {com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity}
+10:26:07 | INFO    | 启动应用 [files] -> com.android.documentsui/<launcher>
+10:26:26 | INFO    | 启动应用 [files] -> com.google.android.documentsui/<launcher>
+10:26:38 | WARNING | 启动应用失败 files: 无法启动应用 [files]。
+10:26:41 | INFO    | 启动应用 [settings] -> com.android.settings/com.android.settings.Settings
+10:27:00 | WARNING | 启动应用失败 settings: 无法启动应用 [settings]。
+10:27:03 | INFO    | 启动应用 [maps] -> com.google.android.apps.maps/com.google.android.maps.MapsActivity
+10:27:08 | WARNING | am start 失败(com.google.android.apps.maps/com.google.android.maps.MapsActivity): Starting: Intent { cmp=com.google.android.apps.maps/com.google.android.maps.MapsActivity }
+Error type 3
+Error: Activity class {com.google.android.apps.maps/com.google.android.maps.MapsActivity} does n
+10:27:20 | WARNING | 启动应用失败 maps: 无法启动应用 [maps]。
+10:27:23 | INFO    | 启动应用 [recorder] -> com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity
+10:27:27 | WARNING | am start 失败(com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity): Starting: Intent { cmp=com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity }
+Error type 3
+Error: Activity class {com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity} does n
+10:27:39 | WARNING | 启动应用失败 recorder: 无法启动应用 [recorder]。
+10:27:41 | INFO    | 会话结束，共重建 0 次
